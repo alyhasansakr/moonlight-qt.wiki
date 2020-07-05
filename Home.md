@@ -13,4 +13,4 @@ Using Moonlight may crash the system and corrupt the graphics drivers so that wh
 
 ### Solution 2: Reinstalling the Nvidia Graphics Driver
 - If solution 1 failed use this tool: https://www.guru3d.com/files-details/display-driver-uninstaller-download.html
-- Afterwards install all Nvidia programs and drivers again
+- Afterwards install again all Nvidia programs and drivers
